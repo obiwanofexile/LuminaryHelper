@@ -2,7 +2,6 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Numerics;
 using System.Text;
-using ImGuiNET;
 using LuminaryHelper.Casting;
 using LuminaryHelper.Minions;
 using LuminaryHelper.Settings;

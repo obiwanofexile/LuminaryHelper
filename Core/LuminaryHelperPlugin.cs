@@ -5,7 +5,6 @@ using System.Numerics;
 using ExileCore;
 using ExileCore.PoEMemory.MemoryObjects;
 using ExileCore.Shared;
-using ImGuiNET;
 using LuminaryHelper.Casting;
 using LuminaryHelper.Diagnostics;
 using LuminaryHelper.Linking;
